@@ -1,0 +1,52 @@
+[
+  {
+    "question_text": "Which is the largest ocean on Earth?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+    "correct_answer": 3
+  },
+  {
+    "question_text": "Who invented the light bulb?",
+    "options": ["Nikola Tesla", "Thomas Edison", "Albert Einstein", "Isaac Newton"],
+    "correct_answer": 2
+  },
+  {
+    "question_text": "Which country is known as the Land of the Rising Sun?",
+    "options": ["China", "Japan", "Thailand", "Korea"],
+    "correct_answer": 2
+  },
+  {
+    "question_text": "What is the largest mammal?",
+    "options": ["Elephant", "Blue Whale", "Giraffe", "Shark"],
+    "correct_answer": 2
+  },
+  {
+    "question_text": "How many continents are there?",
+    "options": ["5", "6", "7", "8"],
+    "correct_answer": 3
+  },
+  {
+    "question_text": "Which is the fastest land animal?",
+    "options": ["Lion", "Tiger", "Cheetah", "Horse"],
+    "correct_answer": 3
+  },
+  {
+    "question_text": "What is the national currency of the USA?",
+    "options": ["Euro", "Dollar", "Pound", "Rupee"],
+    "correct_answer": 2
+  },
+  {
+    "question_text": "Which gas do plants absorb from the atmosphere?",
+    "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+    "correct_answer": 3
+  },
+  {
+    "question_text": "Who wrote the Ramayana?",
+    "options": ["Valmiki", "Vyasa", "Kalidasa", "Tulsidas"],
+    "correct_answer": 1
+  },
+  {
+    "question_text": "Which is the smallest planet in our solar system?",
+    "options": ["Mercury", "Mars", "Venus", "Earth"],
+    "correct_answer": 1
+  }
+]
